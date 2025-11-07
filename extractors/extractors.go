@@ -6,6 +6,7 @@ import (
 
 	"github.com/iawia002/annie/extractors/bcy"
 	"github.com/iawia002/annie/extractors/bilibili"
+	"github.com/iawia002/annie/extractors/cnn"
 	"github.com/iawia002/annie/extractors/douyin"
 	"github.com/iawia002/annie/extractors/douyu"
 	"github.com/iawia002/annie/extractors/facebook"
@@ -48,6 +49,7 @@ func init() {
 		"iesdouyin":  douyinExtractor,
 		"bilibili":   bilibili.New(),
 		"bcy":        bcy.New(),
+		"cnn":        cnn.New(),
 		"pixivision": pixivision.New(),
 		"youku":      youku.New(),
 		"youtube":    youtubeExtractor,
